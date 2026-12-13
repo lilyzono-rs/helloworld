@@ -14,7 +14,7 @@
 
 <!-- ga4:start -->
 <p align="center">
-  Total users <strong>1,867</strong> &nbsp;·&nbsp; Event count <strong>50,404</strong><br>
+  Total users <strong>2000+</strong> &nbsp;·&nbsp; Event count <strong>50,000+</strong><br>
   <sub>GA4 · All-time totals for lilyzono.pages.dev · Updated December 13, 2026</sub>
 </p>
 <!-- ga4:end -->
