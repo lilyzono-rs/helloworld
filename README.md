@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://lilyzono.pages.dev/"><strong>Mở Lilyzono</strong></a> ·
   <a href="https://lilyzono.pages.dev/#guide">Thử với truyện mẫu</a> ·
+  <a href="https://github.com/lilyzono-rs/helloworld/issues/new">Góp ý &amp; báo lỗi</a> ·
   <a href="https://github.com/lilyzono-rs">Tổ chức trên GitHub</a>
 </p>
 
@@ -68,6 +69,15 @@ Mở trang muốn đọc, chọn phương thức dịch rồi bấm **Dịch tra
    - **PSD** — tiếp tục chỉnh các lớp trong Photoshop.
    - **LZP** — lưu dự án để mở lại trong Lilyzono.
    - **ZIP** — tải nhiều trang trong một tệp.
+
+## Góp ý và báo lỗi
+
+Bạn có ý tưởng mới, muốn góp ý về một tính năng hay gặp lỗi khi dùng Lilyzono? Hãy **[mở Issue trên GitHub](https://github.com/lilyzono-rs/helloworld/issues/new)** để chia sẻ với chúng tôi. Bạn có thể viết bằng tiếng Việt.
+
+- **Góp ý tính năng:** Bạn muốn làm gì, đang gặp khó khăn ở đâu và mong Lilyzono thay đổi điều gì?
+- **Báo lỗi:** Hãy cho biết thiết bị, trình duyệt, các bước để gặp lại lỗi và kết quả bạn mong đợi. Nếu có ảnh chụp màn hình, hãy che thông tin riêng tư trước khi đăng.
+
+Nếu [đã có Issue về cùng chủ đề](https://github.com/lilyzono-rs/helloworld/issues), bạn có thể bình luận thêm vào đó để mọi người cùng theo dõi.
 
 ## Dữ liệu và bản quyền
 
