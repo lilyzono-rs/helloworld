@@ -12,6 +12,13 @@
   <a href="https://github.com/lilyzono-rs">Tổ chức trên GitHub</a>
 </p>
 
+<!-- ga4:start -->
+<p align="center">
+  Tổng số người dùng <strong>1.867</strong> &nbsp;·&nbsp; Số lượng sự kiện <strong>50.404</strong><br>
+  <sub>GA4 · Số liệu lũy kế của lilyzono.pages.dev · Cập nhật ngày 13/12/2026</sub>
+</p>
+<!-- ga4:end -->
+
 ## Về chúng tôi
 
 **Lilyzono** là nhóm phát triển bộ công cụ dành cho người đọc và người làm bản dịch truyện tranh. Chúng tôi muốn bạn có thể dịch một bóng thoại ngay lúc đang đọc, rồi mở trình chỉnh sửa để trau chuốt cả trang khi cần.

@@ -12,6 +12,13 @@
   <a href="https://github.com/lilyzono-rs">Our GitHub organization</a>
 </p>
 
+<!-- ga4:start -->
+<p align="center">
+  Total users <strong>1,867</strong> &nbsp;·&nbsp; Event count <strong>50,404</strong><br>
+  <sub>GA4 · All-time totals for lilyzono.pages.dev · Updated December 13, 2026</sub>
+</p>
+<!-- ga4:end -->
+
 ## About us
 
 We’re the team behind **Lilyzono**, a set of tools for comic readers and translators. We built Lilyzono so you can translate a single speech bubble as you read, then open the editor to fine-tune the whole page.
