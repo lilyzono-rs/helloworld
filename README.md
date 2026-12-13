@@ -1,96 +1,96 @@
 <p align="center">
-  <a href="https://lilyzono.pages.dev/"><img src="https://lilyzono.pages.dev/assets/icon-192.png" width="96" height="96" alt="Logo Lilyzono"></a>
+  <a href="https://lilyzono.pages.dev/"><img src="https://lilyzono.pages.dev/assets/icon-192.png" width="96" height="96" alt="Lilyzono logo"></a>
 </p>
 
 <h1 align="center">Lilyzono</h1>
-<p align="center"><strong>Tiếng Việt</strong> · <a href="./README.en.md">English</a></p>
-<p align="center"><strong>Đọc, dịch và chỉnh sửa Manga, Manhwa, Manhua ngay trên trình duyệt.</strong></p>
+<p align="center"><strong>English</strong> · <a href="./README.vi.md">Tiếng Việt</a></p>
+<p align="center"><strong>Read, translate, and edit manga, manhwa, and manhua in your browser.</strong></p>
 <p align="center">
-  <a href="https://lilyzono.pages.dev/"><strong>Mở Lilyzono</strong></a> ·
-  <a href="https://lilyzono.pages.dev/#guide">Thử với truyện mẫu</a> ·
-  <a href="https://github.com/lilyzono-rs/helloworld/issues/new">Góp ý &amp; báo lỗi</a> ·
-  <a href="https://github.com/lilyzono-rs">Tổ chức trên GitHub</a>
+  <a href="https://lilyzono.pages.dev/"><strong>Open Lilyzono</strong></a> ·
+  <a href="https://lilyzono.pages.dev/#guide">Try a sample comic</a> ·
+  <a href="https://github.com/lilyzono-rs/helloworld/issues/new">Share feedback or report a bug</a> ·
+  <a href="https://github.com/lilyzono-rs">Our GitHub organization</a>
 </p>
 
 <!-- ga4:start -->
 <p align="center">
-  Tổng số người dùng <strong>2000+</strong> &nbsp;·&nbsp; Số lượng sự kiện <strong>50.000+</strong><br>
-  <sub>GA4 · Số liệu lũy kế của lilyzono.pages.dev · Cập nhật ngày 13/12/2026</sub>
+  Total users <strong>2000+</strong> &nbsp;·&nbsp; Event count <strong>50,000+</strong><br>
+  <sub>GA4 · All-time totals for lilyzono.pages.dev · Updated December 13, 2026</sub>
 </p>
 <!-- ga4:end -->
 
-## Về chúng tôi
+## About us
 
-**Lilyzono** là nhóm phát triển bộ công cụ dành cho người đọc và người làm bản dịch truyện tranh. Chúng tôi muốn bạn có thể dịch một bóng thoại ngay lúc đang đọc, rồi mở trình chỉnh sửa để trau chuốt cả trang khi cần.
+We’re the team behind **Lilyzono**, a set of tools for comic readers and translators. We built Lilyzono so you can translate a single speech bubble as you read, then open the editor to fine-tune the whole page.
 
-Đây là trang giới thiệu và hướng dẫn sử dụng chính thức của nhóm. Bạn không cần tải kho tài liệu này hay cài phần mềm để dùng web.
+This repository is our official introduction and user guide. You don’t need to download it or install any software to use Lilyzono.
 
 > [!TIP]
-> **Chưa có tệp truyện?** Mở [Hướng dẫn tương tác](https://lilyzono.pages.dev/#guide) để thử dịch một trang và sửa lời thoại trên truyện mẫu. Bạn có thể mở lại bất cứ lúc nào bằng nút **Hướng dẫn** trên trang chủ.
+> **Don’t have a comic handy?** Open the [interactive guide](https://lilyzono.pages.dev/#guide) to translate a sample page and edit the dialogue. You can reopen it anytime by selecting **Quick guide** on the home page.
 
-## Bạn muốn làm gì?
+## What would you like to do?
 
-| Bạn đang có… | Bắt đầu ở… |
+| If you have… | Start here |
 | --- | --- |
-| Ảnh, thư mục, CBZ hoặc ZIP | [Mở chương và đọc](#doc) |
-| Video quay màn hình | [Tách video thành từng trang](#quet) |
-| Một trang truyện cần dịch | [Dịch khi đang đọc](#dich) |
-| Lời thoại cần sửa hoặc bản dịch có sẵn | [Chỉnh sửa và xuất tệp](#studio) |
+| Images, a folder, or a CBZ or ZIP file | [Open and read a chapter](#read) |
+| A screen recording | [Extract pages from a video](#scan) |
+| A page you want to translate | [Translate as you read](#translate) |
+| Dialogue to revise or a translated script | [Edit and export your work](#studio) |
 
-<a name="doc"></a>
-### Mở chương và đọc
+<a name="read"></a>
+### Open and read a chapter
 
-1. Vào **Đọc → Mở từ máy**. Bấm **Chọn tệp** để mở ảnh, CBZ hoặc ZIP. Trên máy tính, bạn cũng có thể kéo thả thư mục hoặc dán ảnh bằng `Ctrl + V`.
-2. Chọn cách đọc phù hợp: **1 trang**, **2 trang** hoặc **Cuộn dọc**.
-3. Khi đọc từng trang, dùng phím `←` / `→` trên máy tính hoặc chạm mép trái / phải trên điện thoại. Nếu thứ tự lật chưa đúng, hãy kiểm tra chiều đọc.
+1. Go to **Read → Local** and select images, a CBZ file, or a ZIP file. On a computer, you can also drag and drop a folder or paste an image with `Ctrl + V`.
+2. Choose a single page, a two-page spread, or vertical scrolling.
+3. In paged mode, use `←` and `→` on your keyboard or tap the left and right edges of your phone screen. If the pages turn the wrong way, check the reading direction.
 
-Muốn theo dõi một bộ truyện? Trong **Khám phá**, bấm vào bìa rồi chọn **+ Theo dõi** để lưu vào **Tủ truyện**. Thao tác này lưu thông tin bộ truyện, không tải các chương về máy.
+Want to follow a series? Open **Search**, select a cover, and choose **+ Follow**. This adds the series to your **Library** without downloading its chapters.
 
-<a name="quet"></a>
-### Tách video thành từng trang
+<a name="scan"></a>
+### Extract pages from a video
 
-1. Mở **Quét chương → Quét video → Chọn video** và chọn bản quay màn hình trên thiết bị.
-2. Lilyzono tự tách trang và cắt phần lề thừa. Xem lại từng ảnh, dùng **Chỉnh khung** nếu cần giữ thêm một phần tranh hoặc bỏ thanh công cụ còn sót lại.
-3. Bấm **Tải ảnh** nếu chỉ cần ảnh trang truyện. Bạn không cần chạy dịch trước khi tải.
+1. Select **Scan chapter → Scan video → Choose a video** and pick a screen recording from your device.
+2. Lilyzono separates the pages and trims excess margins automatically. Review each image and use **Adjust crop** to restore missing artwork or trim a toolbar that’s still visible.
+3. Select **Save image** to download a page. You can save it without translating it first.
 
-**Mẹo khi quay:** Dừng khoảng một giây ở mỗi trang để chữ hiện rõ. Với truyện cuộn dọc, mỗi lần chỉ cuộn khoảng nửa màn hình để hai ảnh liên tiếp có phần trùng nhau.
+**Recording tip:** Pause for about a second on each page so the text stays sharp. For vertically scrolling comics, scroll about half a screen at a time so consecutive frames overlap.
 
-<a name="dich"></a>
-### Dịch khi đang đọc
+<a name="translate"></a>
+### Translate as you read
 
-Mở trang muốn đọc, chọn phương thức dịch rồi bấm **Dịch trang**. Hãy thử một trang trước để kiểm tra cách dịch tên riêng và xưng hô. Nếu muốn đọc liên tục, bật **Tự dịch trước** để chuẩn bị các trang kế tiếp.
+Open a page, choose a translation method, and select **Translate page**. Try one page first to check how the translation handles names and forms of address. Turn on **Translate ahead** to prepare upcoming pages while you read.
 
-| Phương thức | Điều cần biết |
+| Method | What to expect |
 | --- | --- |
-| Google Dịch | Văn bản cần dịch được gửi tới Google. |
-| API Key riêng | Tùy thiết lập, nhà cung cấp bạn chọn có thể nhận văn bản hoặc hình ảnh. Phí sử dụng phụ thuộc vào nhà cung cấp. |
-| AI trên máy | Mô hình chạy trên thiết bị sau khi tải về. Lần đầu có thể cần nhiều dung lượng và bộ nhớ. |
+| Google Translate | Lilyzono sends the text to Google for translation. |
+| Your own API key | Depending on your settings, your provider may receive text or images. The provider’s usage fees may apply. |
+| On-device AI | The model runs on your device after the initial download. It may need substantial storage and memory. |
 
 <a name="studio"></a>
-### Chỉnh sửa và xuất tệp
+### Edit and export your work
 
-1. Chuyển sang **Chỉnh sửa** để mở Studio và chọn trang cần làm.
-2. Dùng **Xóa chữ** để làm sạch phần thoại gốc. Kiểm tra vùng chọn để tránh xóa nhầm nét tranh.
-3. Nếu đã có lời dịch, chọn **Bản có sẵn** để nhập từ TXT, DOCX hoặc XLSX. Dùng **Dàn chữ** để đặt lời thoại vào khung, rồi chỉnh vị trí, phông và cỡ chữ.
-4. Chọn định dạng theo việc bạn muốn làm tiếp:
-   - **PNG** — lưu ảnh hoàn chỉnh để đọc hoặc chia sẻ.
-   - **PSD** — tiếp tục chỉnh các lớp trong Photoshop.
-   - **LZP** — lưu dự án để mở lại trong Lilyzono.
-   - **ZIP** — tải nhiều trang trong một tệp.
+1. Select **Edit** to open Studio, then choose a page.
+2. Check the selected areas to avoid erasing artwork. Use **Clean text** to remove the original lettering.
+3. If you already have a translation, choose **Existing Script** to import a TXT, DOCX, or XLSX file. Select **Typeset** to place the dialogue, then adjust the position, font, and size.
+4. Choose an export format based on what you want to do next:
+   - **PNG** — save a finished page for reading or sharing.
+   - **PSD** — keep editing individual layers in Photoshop.
+   - **LZP** — save a project to reopen in Lilyzono.
+   - **ZIP** — download multiple pages in one archive.
 
-## Góp ý và báo lỗi
+## Feedback and bug reports
 
-Bạn có ý tưởng mới, muốn góp ý về một tính năng hay gặp lỗi khi dùng Lilyzono? Hãy **[mở Issue trên GitHub](https://github.com/lilyzono-rs/helloworld/issues/new)** để chia sẻ với chúng tôi. Bạn có thể viết bằng tiếng Việt.
+Have an idea, a suggestion about a feature, or a bug to report? **[Open a GitHub issue](https://github.com/lilyzono-rs/helloworld/issues/new)** and tell us about it. You’re welcome to write in English or Vietnamese.
 
-- **Góp ý tính năng:** Bạn muốn làm gì, đang gặp khó khăn ở đâu và mong Lilyzono thay đổi điều gì?
-- **Báo lỗi:** Hãy cho biết thiết bị, trình duyệt, các bước để gặp lại lỗi và kết quả bạn mong đợi. Nếu có ảnh chụp màn hình, hãy che thông tin riêng tư trước khi đăng.
+- **Feature suggestions:** What are you trying to do, what gets in the way, and what would you like Lilyzono to do differently?
+- **Bug reports:** Include your device and browser, the steps to reproduce the problem, what happened, and what you expected. Hide personal information in screenshots before posting.
 
-Nếu [đã có Issue về cùng chủ đề](https://github.com/lilyzono-rs/helloworld/issues), bạn có thể bình luận thêm vào đó để mọi người cùng theo dõi.
+If [an existing issue](https://github.com/lilyzono-rs/helloworld/issues) covers the same topic, add a comment there so everyone can follow the discussion.
 
-## Dữ liệu và bản quyền
+## Data and copyright
 
-Lịch sử đọc, tủ truyện và các thiết lập được lưu trong trình duyệt. Hãy sao lưu trước khi đổi thiết bị hoặc xóa dữ liệu trình duyệt. Không chia sẻ API Key hay ảnh chứa thông tin riêng tư trong bài viết công khai.
+Your browser stores your reading history, library, and preferences. Back them up before switching devices or clearing browser data. Never post API keys or screenshots containing private information in public issues.
 
-Lilyzono không lưu trữ hoặc phân phối các chương truyện có bản quyền. Hãy sử dụng nội dung bạn có quyền xử lý và ủng hộ tác giả qua các kênh phát hành chính thức.
+Lilyzono does not host or distribute copyrighted comic chapters. Only use content you have the right to process, and support creators through official releases.
 
-[Miễn trừ trách nhiệm và bản quyền](https://lilyzono.pages.dev/disclaimer.html) · [Quay lại Lilyzono](https://lilyzono.pages.dev/)
+[Disclaimer and copyright (Vietnamese)](https://lilyzono.pages.dev/disclaimer.html) · [Back to Lilyzono](https://lilyzono.pages.dev/)
