@@ -10,9 +10,9 @@
   <a href="https://github.com/lilyzono-rs">Tổ chức trên GitHub</a>
 </p>
 
-## Về chúng mình
+## Về chúng tôi
 
-**Lilyzono** là nhóm phát triển bộ công cụ dành cho người đọc và người làm bản dịch truyện tranh. Chúng mình muốn bạn có thể dịch một bóng thoại ngay lúc đang đọc, rồi mở trình chỉnh sửa để trau chuốt cả trang khi cần.
+**Lilyzono** là nhóm phát triển bộ công cụ dành cho người đọc và người làm bản dịch truyện tranh. Chúng tôi muốn bạn có thể dịch một bóng thoại ngay lúc đang đọc, rồi mở trình chỉnh sửa để trau chuốt cả trang khi cần.
 
 Đây là trang giới thiệu và hướng dẫn sử dụng chính thức của nhóm. Bạn không cần tải kho tài liệu này hay cài phần mềm để dùng web.
 
