@@ -3,6 +3,7 @@
 </p>
 
 <h1 align="center">Lilyzono</h1>
+<p align="center"><strong>Tiếng Việt</strong> · <a href="./README.en.md">English</a></p>
 <p align="center"><strong>Đọc, dịch và chỉnh sửa Manga, Manhwa, Manhua ngay trên trình duyệt.</strong></p>
 <p align="center">
   <a href="https://lilyzono.pages.dev/"><strong>Mở Lilyzono</strong></a> ·
