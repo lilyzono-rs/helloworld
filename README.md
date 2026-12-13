@@ -4,7 +4,7 @@
 
 <h1 align="center">Lilyzono</h1>
 <p align="center"><strong>English</strong> · <a href="./README.vi.md">Tiếng Việt</a></p>
-<p align="center"><strong>Read, translate, and edit manga, manhwa, and manhua in your browser.</strong></p>
+<p align="center"><strong>Read, translate, and edit your own comic files in your browser.</strong></p>
 <p align="center">
   <a href="https://lilyzono.pages.dev/"><strong>Open Lilyzono</strong></a> ·
   <a href="https://lilyzono.pages.dev/#guide">Try a sample comic</a> ·
@@ -21,9 +21,9 @@
 
 ## About us
 
-We’re the team behind **Lilyzono**, a set of tools for comic readers and translators. We built Lilyzono so you can translate a single speech bubble as you read, then open the editor to fine-tune the whole page.
+We built **Lilyzono** for readers and translators who work with their own files. You can translate a speech bubble as you read, then open Studio to adjust the lettering on the page.
 
-This repository is our official introduction and user guide. You don’t need to download it or install any software to use Lilyzono.
+Lilyzono has no public comic catalog. Start with a file you have permission to use or try the sample below. You don’t need an account or a software installation.
 
 > [!TIP]
 > **Don’t have a comic handy?** Open the [interactive guide](https://lilyzono.pages.dev/#guide) to translate a sample page and edit the dialogue. You can reopen it anytime by selecting **Quick guide** on the home page.
@@ -33,27 +33,35 @@ This repository is our official introduction and user guide. You don’t need to
 | If you have… | Start here |
 | --- | --- |
 | Images, a folder, or a CBZ or ZIP file | [Open and read a chapter](#read) |
-| A screen recording | [Extract pages from a video](#scan) |
+| A chapter you’ve already opened | [Resume reading or back up your Library](#library) |
+| A browser tab, screenshots, or a recording | [Scan and review pages](#scan) |
 | A page you want to translate | [Translate as you read](#translate) |
 | Dialogue to revise or a translated script | [Edit and export your work](#studio) |
 
 <a name="read"></a>
 ### Open and read a chapter
 
-1. Go to **Read → Local** and select images, a CBZ file, or a ZIP file. On a computer, you can also drag and drop a folder or paste an image with `Ctrl + V`.
+1. Go to [Read → Local](https://lilyzono.pages.dev/#local) and select **Files** to open images or a CBZ or ZIP archive. On a computer, you can also drag and drop a folder or paste an image with `Ctrl + V`.
 2. Choose a single page, a two-page spread, or vertical scrolling.
 3. In paged mode, use `←` and `→` on your keyboard or tap the left and right edges of your phone screen. If the pages turn the wrong way, check the reading direction.
 
-Want to follow a series? Open **Search**, select a cover, and choose **+ Follow**. This adds the series to your **Library** without downloading its chapters.
+<a name="library"></a>
+### Resume reading or back up your Library
+
+Open [Read → Library](https://lilyzono.pages.dev/#library) to filter your saved titles, mark favorites, or resume a chapter. If the pages are no longer on your device, reopen the original file. Titles you previously followed keep their progress and notes, but Lilyzono no longer fetches covers or links to publisher pages.
+
+Before changing browsers or clearing site data, select **Backup**. Use **Restore** in the other browser, or transfer your reading data with **Sync Code**. These options carry reading progress, library entries, and glossaries, **not the original pages**. Keep your files and Studio projects separately.
 
 <a name="scan"></a>
-### Extract pages from a video
+### Scan and review pages
 
-1. Select **Scan chapter → Scan video → Choose a video** and pick a screen recording from your device.
-2. Lilyzono separates the pages and trims excess margins automatically. Review each image and use **Adjust crop** to restore missing artwork or trim a toolbar that’s still visible.
-3. Select **Save image** to download a page. You can save it without translating it first.
+Open [Scan chapter](https://lilyzono.pages.dev/#scan). **Check the box confirming you have the right to process this content.** The confirmation applies to one scan or import. If you cancel the tab picker, check the box again before retrying.
 
-**Recording tip:** Pause for about a second on each page so the text stays sharp. For vertically scrolling comics, scroll about half a screen at a time so consecutive frames overlap.
+| Source | What to do |
+| --- | --- |
+| Browser tab | Select **Share tab & scan**, choose the tab, then select **Finish & preview** when done. If your browser doesn’t support tab sharing, use screenshots instead. |
+| Screenshots | Select **Choose screenshots** and review the page order before reading or translating. |
+| Screen recording | Select **Scan video → Choose a video**. The recording must be at most 10 minutes and 512 MB. Use **Adjust crop** to correct the automatic crop, then **Save image** to save a page without translating it. |
 
 <a name="translate"></a>
 ### Translate as you read
@@ -73,7 +81,7 @@ Open a page, choose a translation method, and select **Translate page**. Try one
 2. Check the selected areas to avoid erasing artwork. Use **Clean text** to remove the original lettering.
 3. If you already have a translation, choose **Existing Script** to import a TXT, DOCX, or XLSX file. Select **Typeset** to place the dialogue, then adjust the position, font, and size.
 4. Choose an export format based on what you want to do next:
-   - **PNG** — save a finished page for reading or sharing.
+   - **PNG** — save a finished page as an image.
    - **PSD** — keep editing individual layers in Photoshop.
    - **LZP** — save a project to reopen in Lilyzono.
    - **ZIP** — download multiple pages in one archive.
@@ -89,8 +97,8 @@ If [an existing issue](https://github.com/lilyzono-rs/helloworld/issues) covers 
 
 ## Data and copyright
 
-Your browser stores your reading history, library, and preferences. Back them up before switching devices or clearing browser data. Never post API keys or screenshots containing private information in public issues.
+Your browser stores your reading history, library, and preferences. Online translation may send text or images to the provider you choose. Never post API keys, backups, sync codes, or private screenshots in public issues.
 
-Lilyzono does not host or distribute copyrighted comic chapters. Only use content you have the right to process, and support creators through official releases.
+Use only content you have permission to process and follow the source’s terms. Checking the box does not give you permission to publish or distribute the original artwork or a translation.
 
 [Disclaimer and copyright (Vietnamese)](https://lilyzono.pages.dev/disclaimer.html) · [Back to Lilyzono](https://lilyzono.pages.dev/)
