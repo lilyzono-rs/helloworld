@@ -14,7 +14,7 @@
 
 <!-- ga4:start -->
 <p align="center">
-  Tổng số người dùng <strong>1.867</strong> &nbsp;·&nbsp; Số lượng sự kiện <strong>50.404</strong><br>
+  Tổng số người dùng <strong>2000+</strong> &nbsp;·&nbsp; Số lượng sự kiện <strong>50.000+</strong><br>
   <sub>GA4 · Số liệu lũy kế của lilyzono.pages.dev · Cập nhật ngày 13/12/2026</sub>
 </p>
 <!-- ga4:end -->
